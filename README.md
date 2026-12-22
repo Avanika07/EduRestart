@@ -1,16 +1,73 @@
-# React + Vite
+**EduRestart – Education Restart Platform**
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+**Project Overview**
 
-Currently, two official plugins are available:
+EduRestart is a web-based platform designed to help individuals who have discontinued their education restart their learning journey. It supports both men and women by providing useful educational resources, course information, career guidance, and learning opportunities.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+The main goal of EduRestart is to make education accessible to everyone and encourage individuals to continue their studies, improve their skills, and build a better future.
 
-## React Compiler
+**Objectives**
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- Help people restart their discontinued education.
+- Provide information about educational opportunities.
+- Make learning resources easily accessible.
+- Provide information about scholarships and courses.
+- Support skill development and career growth.
+- Encourage lifelong learning.
+- Create equal learning opportunities for everyone.
 
-## Expanding the ESLint configuration
+**Key Features**
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- User Registration and Login
+- Educational Opportunities
+- Course Exploration
+- Scholarship Information
+- User-Friendly Interface
+- Responsive Design
+- Contact and Support
+
+**Technologies Used**
+
+- HTML5 – Structure of the website.
+- CSS3 – Styling and layout.
+- JavaScript – Interactive functionality.
+- React.js – Building reusable UI components.
+- Bootstrap – Responsive design.
+- VS Code – Used as the development environment.
+
+ **System Workflow**
+ 
+- User visits the EduRestart website.
+- User explores the available educational information.
+- User views courses and learning opportunities.
+- User explores career guidance and skill-development resources.
+- User selects suitable learning opportunities to continue their education.
+
+**Advantages:**
+
+- Supports both men and women in restarting education.
+- Provides educational information in one place.
+- Saves time in searching for learning opportunities.
+- Encourages self-learning and skill development.
+- Provides awareness about scholarships and courses.
+- Supports career growth and lifelong learning.
+
+**Future Enhancements:**
+
+- Backend integration using Java Spring Boot.
+- Database integration using MongoDB.
+- Secure user authentication.
+- Online course enrollment.
+- AI-based personalized course recommendations.
+- Online mentor support.
+- Notifications about new courses and scholarships.
+- Multiple language support.
+
+**Learning Outcomes**
+
+- Enhanced frontend development skills.
+- Learned responsive web design.
+- Improved JavaScript and React.js knowledge.
+- Developed problem-solving abilities.
+- Understood real-world educational challenges.
+- Learned to build an inclusive educational platform.
