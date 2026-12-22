@@ -43,7 +43,7 @@ The main goal of EduRestart is to make education accessible to everyone and enco
 - User explores career guidance and skill-development resources.
 - User selects suitable learning opportunities to continue their education.
 
-**Advantages:**
+**Advantages**
 
 - Supports both men and women in restarting education.
 - Provides educational information in one place.
@@ -52,7 +52,7 @@ The main goal of EduRestart is to make education accessible to everyone and enco
 - Provides awareness about scholarships and courses.
 - Supports career growth and lifelong learning.
 
-**Future Enhancements:**
+**Future Enhancements**
 
 - Backend integration using Java Spring Boot.
 - Database integration using MongoDB.
